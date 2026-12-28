@@ -1,56 +1,79 @@
+<div dir="rtl" align="center">
+
+# سورنا
+
+**توسعه‌دهنده وب و بک‌اند · مؤسس [surencode](https://surencode.ir)**
+
+فروشگاه اینترنتی، ربات تلگرام، رزرو آنلاین و اتوماسیون‌سازی توسعه می‌دم.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**فهرست:** [پروژه‌ها](#پروژهها) · [خدمت‌ها](#خدمتها) · [تماس](#تماس)
+
+</div>
+
 <div dir="rtl">
 
-# سلام، من سورنام 👋
+## پروژه‌ها
 
-توسعه‌دهنده وب و بک‌اند و مؤسس [surencode](https://surencode.ir) هستم. فروشگاه اینترنتی، ربات تلگرام، رزرو آنلاین و اتوماسیون‌سازی توسعه می‌دم؛ با PHP و Laravel و JavaScript و WordPress و WooCommerce.
+| پروژه | چی هست | نقش من | لینک |
+| --- | --- | --- | --- |
+| **خانه‌مدرن** | فروشگاه اینترنتی لوازم خانه با ربات فروشگاهی تلگرام | مدیر پروژه و توسعه‌دهنده اصلی | [سایت زنده](https://modern-house.gv.uy) |
+| **یاسان‌شاپ** | فروشگاه پوشاک با لاراول، سریع و راحت روی موبایل | توسعه‌دهنده ارشد بک‌اند | [سایت زنده](https://yasan.rezprs-shop.ir) |
+| **سورنَما** | پلتفرم فیلم و سریال با کاتالوگ و پخش قسمت‌ها | معمار و توسعه‌دهنده پلتفرم | [سایت زنده](https://surnama.loc.cc) |
+| **آریا تجهیز** | سایت شرکتی تجهیزات صنعتی، تمیز و واکنش‌گرا | طراح رابط و تجربه کاربری | [سایت زنده](https://aria-equipment.loc.cc) |
+| **میترا** | سیستم مدیریت فروشگاه؛ مشتری، سفارش و پیگیری فروش | تحلیل‌گر و توسعه‌دهنده سیستم | — |
 
-## پروژه‌هایی که تحویل دادم
-
-### خانه‌مدرن — فروشگاه اینترنتی و ربات تلگرام
+### خانه‌مدرن
 ![خانه‌مدرن](https://surencode.ir/project-concepts/poster-khane-modern.webp)
 
 این فروشگاه رو از صفر بالا آوردم؛ مشتری محصول رو پیدا می‌کنه، سفارش می‌ده و پرداخت می‌کنه، صاحب فروشگاه هم از پنل همه‌چیز رو مدیریت می‌کنه. ربات تلگرامش رو هم کنارش ساختم که خرید از تلگرام هم ممکن باشه.
 
-- **نقش من:** مدیر پروژه و توسعه‌دهنده اصلی
-- **تکنولوژی:** WordPress، WooCommerce، PHP، JavaScript
-- **سایت زنده:** [modern-house.gv.uy](https://modern-house.gv.uy)
+`WordPress` `WooCommerce` `PHP` `JavaScript`
 
-### یاسان‌شاپ — فروشگاه پوشاک
+### یاسان‌شاپ
 ![یاسان‌شاپ](https://surencode.ir/project-concepts/poster-yasan.webp)
 
 فروشگاه پوشاکیه که با لاراول توسعه‌ش دادم؛ تمرکزم روی سرعت و راحتی خرید با موبایل بود، از دیدن محصول تا ثبت سفارش و مدیریت فروشگاه.
 
-- **نقش من:** توسعه‌دهنده ارشد بک‌اند
-- **تکنولوژی:** Laravel، PHP، JavaScript
-- **سایت زنده:** [yasan.rezprs-shop.ir](https://yasan.rezprs-shop.ir)
+`Laravel` `PHP` `JavaScript`
 
-### سورنَما — پلتفرم فیلم و سریال
+### سورنَما
 ![سورنَما](https://surencode.ir/project-concepts/poster-surenama.webp)
 
 پلتفرم فیلم و سریالیه که معماری و توسعه‌ش با خودم بود؛ کاتالوگ، صفحه هر فیلم و سریال و پخش قسمت‌ها رو طوری چیدم که کاربر سریع به چیزی که می‌خواد برسه.
 
-- **نقش من:** معمار و توسعه‌دهنده پلتفرم
-- **تکنولوژی:** Laravel، PHP، JavaScript
-- **سایت زنده:** [surnama.loc.cc](https://surnama.loc.cc)
+`Laravel` `PHP` `JavaScript`
 
-### آریا تجهیز — سایت شرکتی تجهیزات صنعتی
+### آریا تجهیز
 ![آریا تجهیز](https://surencode.ir/project-concepts/poster-aria.webp)
 
 تو این پروژه بیشتر روی ظاهر و تجربه کاربری کار کردم؛ سایت شرکتی تجهیزات صنعتیه با صفحه‌های معرفی محصول و فرم تماس، تمیز و واکنش‌گرا.
 
-- **نقش من:** طراح رابط و تجربه کاربری
-- **تکنولوژی:** WordPress، PHP، JavaScript
-- **سایت زنده:** [aria-equipment.loc.cc](https://aria-equipment.loc.cc)
+`WordPress` `PHP` `JavaScript`
 
-### میترا — سیستم مدیریت فروشگاه
+### میترا
 ![میترا](https://surencode.ir/project-concepts/poster-mitra.webp)
 
 سیستم مدیریت فروشگاهه؛ مشتری و سفارش و پیگیری فروش رو یه‌جا جمع می‌کنه تا صاحب فروشگاه مشتری‌هاش رو گم نکنه و گزارش فروشش رو ببینه.
 
-- **نقش من:** تحلیل‌گر و توسعه‌دهنده سیستم
-- **تکنولوژی:** Laravel، PHP، JavaScript
+`Laravel` `PHP` `JavaScript`
 
----
+## خدمت‌ها
+
+- **فروشگاه اینترنتی** — طراحی و توسعه با وردپرس/ووکامرس یا لاراول
+- **ربات فروشگاهی تلگرام** — خرید و مدیریت سفارش از داخل تلگرام
+- **رزرو آنلاین** — نوبت‌دهی و رزرو برای کسب‌وکارها
+- **اتوماسیون‌سازی و دستیار هوش مصنوعی** — جواب خودکار و کم‌کردن کار دستی
+- **نگهداری ماهانه** — امنیت، بکاپ، آپدیت و پشتیبانی بعد از تحویل
+
+## تماس
 
 🌐 [surencode.ir](https://surencode.ir)
 
